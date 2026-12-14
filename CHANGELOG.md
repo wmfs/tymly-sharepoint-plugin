@@ -1,3 +1,18 @@
+## [1.73.0](https://github.com/wmfs/tymly-sharepoint-plugin/compare/v1.72.0...v1.73.0) (2026-12-14)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.333.0 ([#732](https://github.com/wmfs/tymly-sharepoint-plugin/issues/732)) ([082c613](https://github.com/wmfs/tymly-sharepoint-plugin/commit/082c613b135eab441c3a47a00baa0dbb4c80df44))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#735](https://github.com/wmfs/tymly-sharepoint-plugin/issues/735)) ([0b7b8ac](https://github.com/wmfs/tymly-sharepoint-plugin/commit/0b7b8ac20b07413966b3585727ab89505ac42d3b))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#736](https://github.com/wmfs/tymly-sharepoint-plugin/issues/736)) ([6ff2c49](https://github.com/wmfs/tymly-sharepoint-plugin/commit/6ff2c49cdd56264765a498730168057c0170b3b5))
+* **deps-dev:** update dependency semantic-release to v26 ([#737](https://github.com/wmfs/tymly-sharepoint-plugin/issues/737)) ([5753ccc](https://github.com/wmfs/tymly-sharepoint-plugin/commit/5753cccde13a0b420688a7dc7d170ab8d15f2cfe))
+* **deps:** update dependency @wmfs/sharepoint to v1.67.0 ([#738](https://github.com/wmfs/tymly-sharepoint-plugin/issues/738)) ([f19d785](https://github.com/wmfs/tymly-sharepoint-plugin/commit/f19d785dedbdee3940e82c4cc1c504626cdc9fdb))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([1d68ddc](https://github.com/wmfs/tymly-sharepoint-plugin/commit/1d68ddcdff14be7d62a99f6958edac1b5f8a0ccc))
+* use wmfs/tymly-ci@1 [sc-34622] ([#734](https://github.com/wmfs/tymly-sharepoint-plugin/issues/734)) ([48ac41f](https://github.com/wmfs/tymly-sharepoint-plugin/commit/48ac41f6ecd663f9525684ea3193c3bb2893423c))
+
 ## [1.72.0](https://github.com/wmfs/tymly-sharepoint-plugin/compare/v1.71.0...v1.72.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
